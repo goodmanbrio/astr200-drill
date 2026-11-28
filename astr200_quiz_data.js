@@ -20735,7 +20735,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -20761,7 +20761,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -20787,7 +20787,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -20812,7 +20812,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -20837,7 +20837,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -20862,7 +20862,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -20888,7 +20888,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -20914,7 +20914,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -20940,7 +20940,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -20966,7 +20966,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -20992,7 +20992,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -21017,7 +21017,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -21071,7 +21071,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 5,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -21096,7 +21096,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -21145,7 +21145,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -21171,7 +21171,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -21196,7 +21196,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -21246,7 +21246,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -21272,7 +21272,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -21298,7 +21298,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability of Earth",
     "type": "mcq",
@@ -21323,7 +21323,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -21349,7 +21349,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability of Earth",
     "type": "mcq",
@@ -21373,7 +21373,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 9,
     "topicName": "Age of Solar System",
     "type": "mcq",
@@ -21398,7 +21398,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -21423,7 +21423,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -21449,7 +21449,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -21499,7 +21499,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability of Earth",
     "type": "mcq",
@@ -21575,7 +21575,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -21826,7 +21826,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -22146,7 +22146,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -22170,7 +22170,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -22195,7 +22195,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -22221,7 +22221,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "mcq",
@@ -22294,7 +22294,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -22319,7 +22319,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -22343,7 +22343,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -22368,7 +22368,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -22392,7 +22392,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -22441,7 +22441,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -22491,7 +22491,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "frq",
@@ -22553,7 +22553,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "frq",
@@ -22614,7 +22614,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "frq",
@@ -22653,7 +22653,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -22703,7 +22703,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -22728,7 +22728,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -22753,7 +22753,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -22802,7 +22802,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -22827,7 +22827,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -22852,7 +22852,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -22877,7 +22877,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -22903,7 +22903,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -22979,7 +22979,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -23005,7 +23005,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -23031,7 +23031,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -23057,7 +23057,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -23083,7 +23083,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -23108,7 +23108,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -23134,7 +23134,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -23159,7 +23159,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -23185,7 +23185,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -23210,7 +23210,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -23236,7 +23236,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -23263,7 +23263,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -23287,7 +23287,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 9,
     "topicName": "Age of Solar System",
     "type": "mcq",
@@ -23312,7 +23312,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -23338,7 +23338,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 9,
     "topicName": "Age of Solar System",
     "type": "mcq",
@@ -23363,7 +23363,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -23390,7 +23390,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 3,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "mcq",
@@ -23414,7 +23414,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "mcq",
@@ -23464,7 +23464,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -23563,7 +23563,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -23684,7 +23684,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability of Earth",
     "type": "mcq",
@@ -23708,7 +23708,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -24211,7 +24211,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "mcq",
@@ -24406,7 +24406,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "frq",
@@ -24426,7 +24426,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "frq",
@@ -24603,7 +24603,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -24628,7 +24628,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -24653,7 +24653,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -24678,7 +24678,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -24703,7 +24703,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -24729,7 +24729,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -24754,7 +24754,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -24780,7 +24780,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -24806,7 +24806,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -24832,7 +24832,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -24858,7 +24858,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -24885,7 +24885,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -24910,7 +24910,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -24934,7 +24934,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -24958,7 +24958,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -24983,7 +24983,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -25009,7 +25009,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -25035,7 +25035,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 6,
     "topicName": "Telescopes",
     "type": "mcq",
@@ -25060,7 +25060,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -25086,7 +25086,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -25111,7 +25111,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -25138,7 +25138,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -25163,7 +25163,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -25188,7 +25188,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -25214,7 +25214,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -25239,7 +25239,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -25264,7 +25264,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -25288,7 +25288,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -25314,7 +25314,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability of Earth",
     "type": "mcq",
@@ -25339,7 +25339,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 9,
     "topicName": "Age of Solar System",
     "type": "mcq",
@@ -25364,7 +25364,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability of Earth",
     "type": "mcq",
@@ -25388,7 +25388,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -25413,7 +25413,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "mcq",
@@ -25438,7 +25438,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -25462,7 +25462,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -25486,7 +25486,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "mcq",
@@ -25511,7 +25511,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -25535,7 +25535,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "mcq",
@@ -25560,7 +25560,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "mcq",
@@ -25609,7 +25609,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -25635,7 +25635,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -26361,7 +26361,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "frq",
@@ -26400,7 +26400,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "frq",
@@ -26460,7 +26460,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "frq",
@@ -26480,7 +26480,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "frq",
@@ -26500,7 +26500,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "frq",
@@ -26520,7 +26520,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "frq",
@@ -26540,7 +26540,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "frq",
@@ -26560,7 +26560,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_23S"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -26584,7 +26584,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -26609,7 +26609,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -26633,7 +26633,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability of Earth",
     "type": "mcq",
@@ -26657,7 +26657,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "Universe of Life",
     "type": "mcq",
@@ -26682,7 +26682,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -26708,7 +26708,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -26734,7 +26734,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -26760,7 +26760,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -26786,7 +26786,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -26812,7 +26812,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -26838,7 +26838,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -26864,7 +26864,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -26889,7 +26889,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -26939,7 +26939,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -26963,7 +26963,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 6,
     "topicName": "Telescopes",
     "type": "mcq",
@@ -26988,7 +26988,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 6,
     "topicName": "Telescopes",
     "type": "mcq",
@@ -27013,7 +27013,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -27038,7 +27038,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 9,
     "topicName": "Age of Solar System",
     "type": "mcq",
@@ -27063,7 +27063,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -27089,7 +27089,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -27115,7 +27115,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Tour of Solar System",
     "type": "mcq",
@@ -27141,7 +27141,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -27167,7 +27167,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -27193,7 +27193,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "mcq",
@@ -27218,7 +27218,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -27242,7 +27242,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -27268,7 +27268,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -27293,7 +27293,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "mcq",
@@ -27318,7 +27318,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 9,
     "topicName": "Age of Solar System",
     "type": "mcq",
@@ -27342,7 +27342,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 9,
     "topicName": "Age of Solar System",
     "type": "mcq",
@@ -27367,7 +27367,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -27393,7 +27393,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -27418,7 +27418,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin/Evolution of Life",
     "type": "mcq",
@@ -27443,7 +27443,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -27467,7 +27467,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -27491,7 +27491,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -27517,7 +27517,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability of Earth",
     "type": "mcq",
@@ -28399,7 +28399,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "frq",
@@ -28419,7 +28419,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light/Telescopes",
     "type": "frq",
@@ -28497,7 +28497,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_24F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation of Solar System",
     "type": "frq",
@@ -28541,7 +28541,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -28567,7 +28567,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -28593,7 +28593,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -28619,7 +28619,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_22F"
     ],
     "frequency": 2,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -28643,7 +28643,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 2,
     "topicName": "Night Sky",
     "type": "mcq",
@@ -28669,7 +28669,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -28695,7 +28695,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -28721,7 +28721,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -28747,7 +28747,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -28773,7 +28773,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -28799,7 +28799,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 6,
     "topicName": "Telescopes",
     "type": "mcq",
@@ -28824,7 +28824,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -28849,7 +28849,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -28874,7 +28874,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -28899,7 +28899,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -28924,7 +28924,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -28949,7 +28949,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation",
     "type": "mcq",
@@ -28974,7 +28974,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -28999,7 +28999,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -29023,7 +29023,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -29049,7 +29049,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation",
     "type": "mcq",
@@ -29074,7 +29074,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation",
     "type": "mcq",
@@ -29100,7 +29100,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -29126,7 +29126,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -29151,7 +29151,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -29177,7 +29177,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -29202,7 +29202,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -29227,7 +29227,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -29252,7 +29252,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -29277,7 +29277,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -29303,7 +29303,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -29329,7 +29329,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -29354,7 +29354,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -29379,7 +29379,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -29404,7 +29404,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -29428,7 +29428,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -29452,7 +29452,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -29477,7 +29477,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -29526,7 +29526,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin of Life",
     "type": "mcq",
@@ -29550,7 +29550,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin of Life",
     "type": "mcq",
@@ -30361,7 +30361,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation",
     "type": "frq",
@@ -30380,7 +30380,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "frq",
@@ -30419,7 +30419,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability",
     "type": "frq",
@@ -30461,7 +30461,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_25F"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "frq",
@@ -30501,7 +30501,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -30551,7 +30551,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 4,
     "topicName": "Scientific Revolution",
     "type": "mcq",
@@ -30575,7 +30575,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -30599,7 +30599,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 7,
     "topicName": "Solar System",
     "type": "mcq",
@@ -30624,7 +30624,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation",
     "type": "mcq",
@@ -30649,7 +30649,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -30675,7 +30675,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -30701,7 +30701,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -30727,7 +30727,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "mcq",
@@ -30753,7 +30753,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation",
     "type": "mcq",
@@ -30778,7 +30778,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 8,
     "topicName": "Formation",
     "type": "mcq",
@@ -30828,7 +30828,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -30852,7 +30852,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -30877,7 +30877,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -30902,7 +30902,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -30976,7 +30976,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -31000,7 +31000,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 10,
     "topicName": "Birth of Universe",
     "type": "mcq",
@@ -31025,7 +31025,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability",
     "type": "mcq",
@@ -31099,7 +31099,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -31123,7 +31123,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 9,
     "topicName": "Age",
     "type": "mcq",
@@ -31147,7 +31147,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -31172,7 +31172,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -31196,7 +31196,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -31220,7 +31220,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -31245,7 +31245,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin of Life",
     "type": "mcq",
@@ -31269,7 +31269,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin of Life",
     "type": "mcq",
@@ -31293,7 +31293,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin of Life",
     "type": "mcq",
@@ -31317,7 +31317,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin of Life",
     "type": "mcq",
@@ -31341,7 +31341,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 14,
     "topicName": "Origin of Life",
     "type": "mcq",
@@ -31365,7 +31365,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -31389,7 +31389,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability",
     "type": "mcq",
@@ -31438,7 +31438,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability",
     "type": "mcq",
@@ -31462,7 +31462,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability",
     "type": "mcq",
@@ -31486,7 +31486,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability",
     "type": "mcq",
@@ -31511,7 +31511,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -31633,7 +31633,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -31754,7 +31754,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability",
     "type": "mcq",
@@ -31778,7 +31778,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "mcq",
@@ -31802,7 +31802,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 11,
     "topicName": "Habitability",
     "type": "mcq",
@@ -31850,7 +31850,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 12,
     "topicName": "Climate Change",
     "type": "mcq",
@@ -31972,7 +31972,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "mcq",
@@ -32171,7 +32171,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M2",
     "topicNum": 13,
     "topicName": "Life on Earth",
     "type": "frq",
@@ -32191,7 +32191,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 1,
     "topicName": "A Universe of Life?",
     "type": "frq",
@@ -32250,7 +32250,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "frq",
@@ -32366,7 +32366,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 3,
     "topicName": "History of Astronomy",
     "type": "frq",
@@ -32386,7 +32386,7 @@ window.ASTR200_QUIZ_DATA = [
       "M3_Sample"
     ],
     "frequency": 1,
-    "epoch": "M3",
+    "epoch": "M1",
     "topicNum": 5,
     "topicName": "Matter/Light",
     "type": "frq",
